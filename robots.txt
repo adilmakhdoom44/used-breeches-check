@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adilmakhdoom44.github.io/used-breeches-check/sitemap.xml
